@@ -1,0 +1,8 @@
+# 安装时由 install.ps1 自动生成
+backup/
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
