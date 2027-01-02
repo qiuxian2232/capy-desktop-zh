@@ -6,13 +6,13 @@ A Simplified Chinese language pack for the [Capy](https://capy.ai) desktop clien
 
 The translations have been reviewed and hand-polished for consistent terminology and natural Chinese phrasing, rather than left as literal machine output.
 
-> Currently built for **Capy Desktop 0.14.1.0**. New text added in later versions can be contributed to the dictionary.
+> Currently built for **Capy Desktop 0.14.2**. New text added in later versions can be contributed to the dictionary.
 
 ## Features
 
 - **Runtime translation**: a lightweight injected script translates interface text without touching application code or data
-- **Natural wording**: about 15,000 entries reviewed and polished to read like native Chinese instead of machine translation
-- **Large coverage**: about 15,000 English–Chinese entries and 46 dynamic translation rules for counts, durations, limits, and similar patterns
+- **Natural wording**: about 16,000 entries reviewed and polished to read like native Chinese instead of machine translation
+- **Large coverage**: about 16,000 English–Chinese entries and 46 dynamic translation rules for counts, durations, limits, and similar patterns
 - **Tracks live UI changes**: a `MutationObserver` translates newly opened menus, dialogs, and toasts automatically
 - **Skips content areas safely**: chat messages, code blocks, terminals, editors, and input fields are left untouched
 - **No network requests**: the dictionary is loaded locally; nothing is sent or uploaded
@@ -21,7 +21,7 @@ The translations have been reviewed and hand-polished for consistent terminology
 ## Requirements
 
 - Windows 10 / Windows 11 (x64)
-- Capy Desktop **0.14.1.0** installed (default location: `%LOCALAPPDATA%\Programs\Capy`)
+- Capy Desktop **0.14.2** installed (default location: `%LOCALAPPDATA%\Programs\Capy`)
 
 ## Install
 
